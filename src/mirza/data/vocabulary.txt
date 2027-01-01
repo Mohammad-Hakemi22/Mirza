@@ -1,0 +1,9 @@
+Python|پایتون
+Docker|داکر
+JavaScript|جاوا اسکریپت|جاوااسکریپت
+TypeScript|تایپ اسکریپت|تایپ‌اسکریپت
+Linux|لینوکس
+GitHub|گیت‌هاب|گیت هاب|گیتهاب
+Telegram
+PR|پی آر|پی‌آر
+merge|مرج

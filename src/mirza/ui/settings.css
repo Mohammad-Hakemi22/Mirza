@@ -1,0 +1,42 @@
+#settings, #settings viewport, #settings scrolledwindow { background: @ground; }
+#settings headerbar { background: @side; box-shadow: none; border-bottom: 1px solid @stroke; padding: 4px 12px; }
+#sidebar { background: @side; border-left: 1px solid @stroke; padding: 18px 12px; }
+#settings.english #sidebar { border-left: 0; border-right: 1px solid @stroke; }
+#settings label, #settings button, #settings entry, #settings textview, #settings combobox {
+ font-family: Vazirmatn, sans-serif; font-size: 14px; color: @ink; text-shadow: none; }
+#settings headerbar image { color: @accent; }
+#settings #brand { color: @accent; font-family: sans-serif; font-weight: bold; font-size: 15px; }
+#settings #heading { font-size: 26px; font-weight: bold; }
+#settings #detail, #settings #help, #settings #muted { color: @muted; font-size: 13px; }
+#settings #status { color: @accent; font-size: 13px; }
+#settings #name-question { color: @accent; font-size: 13px; font-weight: bold; }
+#settings #failure { color: @bad; }
+#settings #card { padding: 4px 18px; background: @card; border: 1px solid @stroke; border-radius: 16px; }
+#settings #row { padding: 10px 0; }
+#settings #card separator { background: @stroke; min-height: 1px; }
+#settings button, #settings entry, #settings combobox button, #settings textview, #settings textview text {
+ background: @control; color: @ink; border: 1px solid @stroke; border-radius: 10px;
+ box-shadow: none; padding: 6px 13px; min-height: 24px; }
+#settings textview { padding: 12px; }
+#settings textview text selection, #settings entry selection { background: @accent; color: @on; }
+#settings button:hover { background: @hover; }
+#settings button:disabled { opacity: .48; }
+#settings button:focus, #settings entry:focus { border-color: @accent; }
+#settings headerbar button, #settings button#copy, #settings button#nav {
+ background: transparent; border: 0; min-width: 18px; padding: 6px; }
+#settings button#nav { padding: 10px 14px; }
+#settings button#nav label, #settings button#nav image { color: @muted; }
+#settings button#nav:checked { background: alpha(@accent, 0.13); }
+#settings button#nav:checked label, #settings button#nav:checked image { color: @accent; }
+#settings button#nav:hover, #settings headerbar button:hover, #settings button#copy:hover { background: @hover; }
+#settings #apply, #settings switch:checked, #settings scale highlight, #settings progress { background: @accent; border-color: transparent; }
+#settings #apply:hover { background: shade(@accent, 0.92); }
+#settings #apply label { color: @on; font-weight: bold; }
+#settings #remove label { color: @bad; }
+#settings switch { background: @stroke; border: none; border-radius: 18px; min-width: 44px; min-height: 24px; }
+#settings switch slider, #settings scale slider { background: #fafafa; border-radius: 50%; border: 0; box-shadow: none; min-height: 18px; min-width: 18px; margin: 3px; }
+#settings scale slider { margin: -7px; background: @accent; }
+#settings scale trough, #settings progressbar trough { background: @stroke; border: none; border-radius: 10px; min-height: 5px; }
+#settings #keys { padding: 22px; background: @card; border: 1px solid @stroke; }
+#settings #keys label { color: @accent; font-family: sans-serif; font-size: 21px; font-weight: bold; }
+#settings #preview { background: linear-gradient(120deg, alpha(@accent,0.15), alpha(@muted,0.12)); border-radius: 15px; }

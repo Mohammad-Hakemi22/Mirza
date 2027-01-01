@@ -1,0 +1,26 @@
+# Local builds, downloaded model weights and Nix outputs
+/target/
+/dist/
+/.tinyasr/
+/result
+/result-*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.ruff_cache/
+.pytest_cache/
+.coverage
+
+# Local notes, credentials and editor state
+/TODO.md
+.env
+.env.*
+/.agents/
+/.codex/
+/.aws/
+.idea/
+.vscode/
+*.swp
+*~
